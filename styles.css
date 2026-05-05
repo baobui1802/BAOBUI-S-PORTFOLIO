@@ -1,0 +1,11 @@
+body,h1,h2,h3,p,ul{margin:0;padding:0;}
+body{font-family:Arial,sans-serif;line-height:1.6;}
+header{background:#333;color:white;text-align:center;padding:15px;}
+nav a{color:white;margin:0 10px;text-decoration:none;}
+main{padding:20px;}
+.project{margin-bottom:20px;}
+img{max-width:100%;height:auto;}
+footer{background:#eee;text-align:center;padding:10px;}
+@media (max-width:768px){
+nav a{display:block;margin:10px 0;}
+}
